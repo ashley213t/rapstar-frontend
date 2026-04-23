@@ -26,3 +26,8 @@ The app uses [IBM Granite 3.3 8B Instruct](https://huggingface.co/ibm-granite/gr
 2. Place the compiled backend in `Rapstar-WinUI/Backend/`
 3. Download the model from [ibm-granite/granite-3.3-8b-instruct-GGUF](https://huggingface.co/ibm-granite/granite-3.3-8b-instruct-GGUF) and place it in `Rapstar-WinUI/models/`
 4. Open `Rapstar-WinUI.sln` in Visual Studio and build
+
+ 
+---
+ 
+Claude Opus 4.5/4.6 was used for scaffolding in the code.
