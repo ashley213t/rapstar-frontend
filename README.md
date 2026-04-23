@@ -9,7 +9,7 @@ This repository contains the WinUI 3 frontend only.
 | Component | Location |
 |---|---|
 | WinUI 3 frontend | This repo |
-| Python backend source | Separate repo (link here) |
+| Python backend source | [rapstar-backend](https://github.com/ashley213t/rapstar-backend) |
 | Language model (`.gguf`) | Not in version control (see below) |
 
 ## Backend
@@ -18,11 +18,11 @@ The Python backend is compiled using Nuitka and run as a separate process by the
 
 ## Language Model
 
-The app requires a `.gguf` model file which is not included in this repository due to its size. Place the model file in: Rapstar-WinUI/models/
+The app uses [IBM Granite 3.3 8B Instruct](https://huggingface.co/ibm-granite/granite-3.3-8b-instruct-GGUF) which is not included in this repository due to its size. Download the `.gguf` file from the link and place it in:
 
 ## Getting Started
 
 1. Clone this repo
 2. Place the compiled backend in `Rapstar-WinUI/Backend/`
-3. Place the model file in `Rapstar-WinUI/models/`
+3. Download the model from [ibm-granite/granite-3.3-8b-instruct-GGUF](https://huggingface.co/ibm-granite/granite-3.3-8b-instruct-GGUF) and place it in `Rapstar-WinUI/models/`
 4. Open `Rapstar-WinUI.sln` in Visual Studio and build
