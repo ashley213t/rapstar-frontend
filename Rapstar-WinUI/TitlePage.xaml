@@ -1,0 +1,40 @@
+<Page
+    x:Class="Rapstar_WinUI.TitlePage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="using:Rapstar_WinUI">
+
+    <!-- Replace Background with your existing background brush/color -->
+    <Grid Background="{ThemeResource AppBackgroundBrush}"
+          Tapped="Root_Tapped"
+          PointerPressed="Root_PointerPressed"
+          KeyDown="Root_KeyDown"
+          IsTabStop="True">
+
+        <!-- Make the whole page feel clickable -->
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <StackPanel HorizontalAlignment="Center"
+                    VerticalAlignment="Center"
+                    Spacing="16">
+
+            <!-- Your icon from Assets -->
+            <Image Source="ms-appx:///Assets/rapstar_app_icon.png"
+                   Width="140"
+                   Height="140"
+                   Stretch="UniformToFill"/>
+
+            <TextBlock Text="Rapstar"
+                       FontSize="44"
+                       FontWeight="SemiBold"
+                       HorizontalAlignment="Center"/>
+
+            <TextBlock Text="Click anywhere or press Space to start"
+                       Opacity="0.7"
+                       FontSize="16"
+                       HorizontalAlignment="Center"/>
+        </StackPanel>
+    </Grid>
+</Page>

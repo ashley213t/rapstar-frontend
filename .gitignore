@@ -1,0 +1,34 @@
+# Build output
+Rapstar-WinUI/bin/
+Rapstar-WinUI/obj/
+Rapstar-WinUI (Package)/bin/
+Rapstar-WinUI (Package)/obj/
+
+# Package output
+Rapstar-WinUI (Package)/AppPackages/
+Rapstar-WinUI (Package)/BundleArtifacts/
+
+# Large model files
+Rapstar-WinUI/models/
+
+# Old backend
+Rapstar-WinUI/old_backend/
+
+# Current backend (in other repo)
+Rapstar-WinUI/Backend/
+
+# User-specific Visual Studio settings
+*.user
+
+# Assets cache
+*.assets.cache
+
+# Signing key (contains private key - never commit this)
+*.pfx
+
+# Visual Studio local settings
+.vs/
+
+# NuGet
+*.nupkg
+packages/
